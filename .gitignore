@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+target/
+# Metadata
+metadata/
+src/.metadata/
+src/main/java/com/imb2025/smedico/.metadata/
